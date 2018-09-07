@@ -1,0 +1,1 @@
+https://github.com/ValorenWoW/sunstrider-core/tree/master/doc
