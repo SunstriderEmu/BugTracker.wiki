@@ -4,7 +4,7 @@ Welcome to the sunstrider-core wiki!
 [[Test server commands|Test server commands]]
 
 # Development
-[[Sunstrider core specificities|Sunstrider core specificities]]
+[[Introduction to the Sunstrider core|Introduction to the Sunstrider core]]
 
 ## Tutorial
 [[Core installation|Core installation]]  
