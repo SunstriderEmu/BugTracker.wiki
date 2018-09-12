@@ -9,7 +9,7 @@ Browse the list of [issues](https://github.com/ValorenWoW/sunstrider-core/issues
 Our goals with going open source are multiple:  
     - Allow easier contributions from developers and better visibility to them
     - Prove we are not another bullshitting "worked on secretly for years" server
-    - Give back and make most of our work available to the wow emulation community  
+    - Give back and make our work available to the wow emulation community  
 
 We decided to temporarily remove the scripts as an insurance we're the first server launching with our own core. We're still discussing on the exact time we want to release the scripts, but we will do so eventually.
 
