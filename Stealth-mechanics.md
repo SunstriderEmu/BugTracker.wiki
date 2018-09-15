@@ -28,8 +28,7 @@ Will almost always do visibleDistance += 0
 Substract distance from talents and items of targets
 4. **visibleDistance** += GetTotalAuraModifierByMiscValue(SPELL_AURA_MOD_STEALTH_DETECT, 0):  
  Add distance from own detection auras
-5. Cap **'visibleDistance** at 45f max and 2.5f min.
-:
+5. Cap **visibleDistance** at 45f max and 2.5f min :  
 6. Multiply resulting distance according to this graph:
 
 [[File:stealthdisk.png|border|500px]]
