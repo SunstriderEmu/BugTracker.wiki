@@ -7,19 +7,16 @@
           - entry (0 for any)
           - guid (0 for any)
       
-      - Description : Triggers when a friendly creatures dies *at most
-        60y away*.
+      - Description : Triggers when a friendly creatures dies *at most 60y away*.
       - Note: You can get the killed creature with the target SMART\_TARGET\_ACTION\_INVOKER
   - **EVENT\_VICTIM\_NOT\_IN\_LOS = 101**
       - Arguments:
           - repeat time,
           - invert (triggers if target IS in LoS)
-      - Description: Triggers when current victim is not in Los, checked
-        every <repeat time>.
+      - Description: Triggers when current victim is not in Los, checked every <repeat time>.
   - **SMART\_EVENT\_ATTACKED\_UNIT\_DIED = 102**
       - Arguments: none
-      - Description: Triggers when attacked unit dies (not necessarily
-        killed by creature).
+      - Description: Triggers when attacked unit dies (not necessarily killed by creature).
   - **SMART\_EVENT\_ENTER\_PHASE = 103**
       - Arguments:
           - phase
@@ -55,8 +52,7 @@
   - **SMART\_ACTION\_SELF\_TELEPORT\_ON\_TARGET = 154**
       - Arguments:
           - useVisual
-      - Description: Teleport the creature on the target (on the first found if
-        multiple targets given).
+      - Description: Teleport the creature on the target (on the first found if multiple targets given).
   - **SMART\_ACTION\_ASSIST = 155**
       - Arguments: none
       - Description: Attack start on target's victim, if any.
@@ -139,8 +135,7 @@ This correspond to the added **target\_flags** column in the smart_scripts table
           - summonType
           - duration in ms
           - attackInvoker
-          - **attackVictim**: enable the summoned creature to attack
-        creature's current victim if any.
+          - **attackVictim**: enable the summoned creature to attack creature's current victim if any.
   - **SMART\_ACTION\_TELEPORT = 62**
       - Added two arguments:
           - mapId
@@ -151,7 +146,6 @@ This correspond to the added **target\_flags** column in the smart_scripts table
           - sender
           - action
           - **any**: Ignore two first argument  (event expires on any option selection)
-
 
 -----
 
