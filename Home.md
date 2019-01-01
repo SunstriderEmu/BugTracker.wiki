@@ -12,6 +12,7 @@ Welcome to the sunstrider-core wiki!
 
 ### Scripting
 [[Creatures appearing as dead|Creatures appearing as dead]]
+[[Sun-custom SmartAI|Sun-custom SmartAI]]
 
 
 ## Resources
