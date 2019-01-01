@@ -110,7 +110,7 @@ New functions added for sunstrider.
 
 ### Target flags
 
-You can now use some target flags to filter out targets:
+You can use some target flags to filter out targets.
 
   - **SMART\_TARGET\_FLAG\_IN\_COMBAT\_ONLY = 0x1** 
       - Can only target units in combat
