@@ -151,3 +151,24 @@ This correspond to the added **target\_flags** column in the smart_scripts table
           - sender
           - action
           - **any**: Ignore two first argument  (event expires on any option selection)
+
+
+-----
+
+# Additional templates
+  
+  For SMART\_ACTION\_INSTALL\_AI\_TEMPLATE.
+  - **SMARTAI\_TEMPLATE\_CASTER\_SUN = 6**
+      - Arguments:
+          - spellid
+          - repeatmin
+          - repeatmax
+          - castFlags
+      - Description: Pretty much the same as SMARTAI\_TEMPLATE\_CASTER but with better logic. (Made to avoid breaking compat with the TC SmartAI imports.)
+  - **SMARTAI\_TEMPLATE\_CASTER\_SUN\_ROOT = 7**
+      - Arguments:
+          - spellid
+          - spellRepeat
+          - rootSpellId
+          - rootSpellRepeat
+      - Description: A caster AI that uses a spell to root the target and move away from it.
