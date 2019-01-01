@@ -11,7 +11,7 @@ Welcome to the sunstrider-core wiki!
 [[Coverity scan|Coverity scan]]
 
 ### Scripting
-[[Creatures appearing as dead|Creatures appearing as dead]]
+[[Creatures appearing as dead|Creatures appearing as dead]]  
 [[Sun-custom SmartAI|Sun-custom SmartAI]]
 
 
