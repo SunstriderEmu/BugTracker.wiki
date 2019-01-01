@@ -142,12 +142,12 @@ This correspond to the added **target\_flags** column in the smart_scripts table
           - **attackVictim**: enable the summoned creature to attack
         creature's current victim if any.
   - **SMART\_ACTION\_TELEPORT = 62**
-      - Added two arguments, the parameters are now:
+      - Added two arguments:
           - mapId
           - **ignoreMap** : Ignore first argument. (mapId 0 is a valid map)
           - **useVisual** : Use spell 41232 as visual.
   - **SMART\_EVENT\_GOSSIP\_SELECT**
-      - Added one argument, the parameters are now:
+      - Added one argument:
           - sender
           - action
           - **any**: Ignore two first argument  (event expires on any option selection)
