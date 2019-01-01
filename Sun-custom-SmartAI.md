@@ -1,5 +1,7 @@
 # Added
 
+New functions added for sunstrider.
+
 ## Events
   - **SMART\_EVENT\_FRIENDLY\_KILLED = 100**
       - Arguments:
@@ -129,6 +131,8 @@ This correspond to the added **target\_flags** column in the smart_scripts table
 
 # Modified
 
+Already existing on TrinityCore but with altered arguments.
+
   - **SMART\_ACTION\_SUMMON\_CREATURE = 12**
       - Added one argument:
           - CreatureID
@@ -151,7 +155,8 @@ This correspond to the added **target\_flags** column in the smart_scripts table
 
 # Additional templates
   
-  For SMART\_ACTION\_INSTALL\_AI\_TEMPLATE.
+Templates for SMART\_ACTION\_INSTALL\_AI\_TEMPLATE.
+
   - **SMARTAI\_TEMPLATE\_CASTER\_SUN = 6**
       - Arguments:
           - spellid
