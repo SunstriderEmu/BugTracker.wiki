@@ -36,6 +36,9 @@ New functions added for sunstrider.
       - Arguments:
           - event phase mask (<= SMART_EVENT_PHASE_ALL)
       - Description: INTERNAL USE ONLY
+  - **SMART\_EVENT\_ON\_TARGET\_DODGE = 107**
+      - Arguments: none
+      - Description: Triggers a melee target dodges an attack (white or spell)
 
 ## Actions
 
