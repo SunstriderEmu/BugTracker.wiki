@@ -1,5 +1,5 @@
 # TBC
-
+`
 Buildings/Stormwind.wmo / 5
 Buildings/Stormwind.wmo / 5
 Buildings/Stormwind.wmo / 5
@@ -347,10 +347,11 @@ Buildings/Wailingcaverns_Instance.wmo / 5
 Buildings/Wailingcaverns_Instance.wmo / 5
 Buildings/Woodtroll_Temple.wmo / 5
 Buildings/Zulaman_Fountain.wmo / 1
-
+`
 
 # TLK
 
+`
 Buildings/Stormwind.wmo / 13
 Buildings/Stormwind.wmo / 13
 Buildings/Stormwind.wmo / 13
@@ -725,3 +726,4 @@ Buildings/Woodtroll_Temple02.wmo / 13
 Buildings/Zd_Coliseum.wmo / 13
 Buildings/Zd_Coliseum.wmo / 13
 Buildings/Zulaman_Fountain.wmo / 13
+`
