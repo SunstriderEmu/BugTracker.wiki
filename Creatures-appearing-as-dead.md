@@ -6,3 +6,5 @@ You may also want to set `UNIT_FIELD_FLAGS` to `UNIT_FLAG_NOT_SELECTABLE` in som
 Note that all this will not make the creature passive, you'll also need to change the react state of the creature with `creature->SetReactState(REACT_PASSIVE)`
 
 Note that to make the creature not rotating if they have a gossip, you need to add the `UNIT_FLAG_STUNNED`.
+
+Check spell 29266 to apply all that at once.
