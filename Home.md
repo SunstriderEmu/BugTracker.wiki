@@ -5,6 +5,7 @@ Welcome to the sunstrider-core wiki!
 
 # Development
 [[Introduction to the Sunstrider core|Introduction to the Sunstrider core]]
+[[Database tables|Database tables]]
 
 ## Tutorial
 [[Core installation|Core installation]]  
